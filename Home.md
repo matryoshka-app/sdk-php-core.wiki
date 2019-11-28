@@ -1,1 +1,3 @@
-Welcome to the sdk-php-core wiki!
+Platform Matryoshka - a platform for your mini applications, based on the widget system. This is in some sense an analogue of chat bots, so popular today but for applications. The first application can be created in just a few minutes by creating a new application in the personal account of the developer and set your webhook receive requests from the user.
+
+[Docs](https://matryoshka.app/docs/about/en)
